@@ -1,0 +1,47 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Golden Step School</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html"><span class="logo">GSS</span><span class="brand-text">Golden Step School</span></a>
+      <nav class="navlinks">
+        <a href="index.html">Home</a><a href="admissions.html">Admissions</a><a href="staff.html">Staff</a><a href="calendar.html">Calendar</a><a href="contact.html" class="btn-outline">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle5">☰</button>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <section class="contact-grid">
+      <div class="contact-card">
+        <h1>Contact Us</h1>
+        <p class="lead">Questions about admissions? Want to schedule a tour? Get in touch.</p>
+        <form id="contactForm" class="contact-form" onsubmit="return submitContact(event)">
+          <label>Full name<input type="text" name="name" required></label>
+          <label>Email<input type="email" name="email" required></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <div class="form-actions"><button type="submit" class="btn-primary">Send Message</button><div id="formStatus" class="small muted"></div></div>
+        </form>
+        <div class="contact-info">
+          <p><strong>Email:</strong> admissions@GoldenStep.example</p>
+          <p><strong>Phone:</strong> +234 9049542244</p>
+          <p><strong>Address:</strong> 123 Learning Lane, Hometown</p>
+        </div>
+      </div>
+      <div class="map-card">
+        <h3>Our Location</h3>
+        <div class="map-wrap"><iframe src="https://maps.google.com/maps?q=6.5244,3.3792&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner">© <span id="year5"></span> Golden Step School</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

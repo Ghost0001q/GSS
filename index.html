@@ -1,0 +1,73 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Golden Step School — Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html"><span class="logo">GSS</span><span class="brand-text">Golden Step School</span></a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="staff.html">Staff</a>
+        <a href="calendar.html">Calendar</a>
+        <a href="contact.html" class="btn-outline">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-plate">
+      <div class="slideshow" id="slideshow" aria-hidden="false">
+        <div class="slide active" style="background-image:url('images/hero1.svg')"></div>
+        <div class="slide" style="background-image:url('images/hero2.svg')"></div>
+        <div class="slide" style="background-image:url('images/hero3.svg')"></div>
+        <button class="slide-btn prev" id="prevBtn" aria-label="Previous slide">‹</button>
+        <button class="slide-btn next" id="nextBtn" aria-label="Next slide">›</button>
+      </div>
+      <div class="hero-content container">
+        <h1>Academic Excellence. Global Perspectives.</h1>
+        <p class="lead">Preparing students for leadership, innovation and responsible citizenship.</p>
+        <div class="hero-ctas">
+          <a class="btn-primary" href="admissions.html">Apply Now</a>
+          <a class="btn-ghost" href="staff.html">Meet Our Staff</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container features">
+      <div class="feature"><h3>Rigorous Curriculum</h3><p>Strong academic pathways from early years to secondary.</p></div>
+      <div class="feature"><h3>Modern Facilities</h3><p>Laboratories, library, sports complex and performance spaces.</p></div>
+      <div class="feature"><h3>Global Outlook</h3><p>Enrichment programs, exchange opportunities and leadership training.</p></div>
+    </section>
+
+    <section class="container gallery-section">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <img src="images/gallery1.jpeg" alt="Sports Day">
+        <img src="images/gallery2.jpeg" alt="Science Lab">
+		<img src="images/gallery3.jpeg" alt="Art Fair">
+		<img src="images/gallery4.jpeg" alt="Library">
+		<img src="images/gallery5.jpeg" alt="choir">
+		<img src="images/gallery6.jpeg" alt="Field Trip">
+        <img src="images/download.jpg" alt="Classroom">
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Golden Step School</div>
+      <div class="small muted">All rights reserved</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
